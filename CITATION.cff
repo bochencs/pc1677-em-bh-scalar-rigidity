@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this work using the following metadata."
+title: "Scalar growth and axis rigidity in stationary electrovacuum"
+authors:
+  - given-names: Bo
+    family-names: Chen
+    affiliation: Independent Researcher
+license: MIT
+date-released: 2026-12-17
+preferred-citation:
+  type: manuscript
+  title: "Scalar growth and axis rigidity in stationary electrovacuum"
+  authors:
+    - given-names: Bo
+      family-names: Chen
+      affiliation: Independent Researcher
+  year: 2026

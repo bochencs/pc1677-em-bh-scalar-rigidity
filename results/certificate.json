@@ -1,0 +1,18 @@
+{
+  "axis_force": "3/52",
+  "exact_ricci_maxwell": [
+    "Kerr-Newman",
+    "extreme RN",
+    "two-centre MP",
+    "Breton-Manko"
+  ],
+  "pair_ernst": "pass",
+  "status": "pass",
+  "stress": {
+    "minimum_scaled_radius": 1e-10,
+    "passed": 20000,
+    "seed": 1677
+  },
+  "target": "curvature, Hessian, coframe dilation and translated twist",
+  "weyl": "quadratures, Laplacian, row norm, drift bound and barrier"
+}
